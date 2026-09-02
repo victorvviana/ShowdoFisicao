@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16332a">
+  <title>Show do Fisicão — Quadro-Negro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="board-doodles" aria-hidden="true"></div>
+
+  <main class="app">
+    <!-- Tela inicial -->
+    <section id="startScreen" class="screen active board-scene">
+      <div class="chalk-title">
+        <span class="chalk-title-line">SHOW DO</span>
+        <span class="chalk-title-line accent">FISICÃO</span>
+      </div>
+      <p class="chalk-subtitle">O desafio de Física que testa até onde vai o seu conhecimento.</p>
+
+      <div class="note-card note-card--start">
+        <span class="tape tape--left"></span>
+        <span class="tape tape--right"></span>
+        <h2 class="note-heading">Prepare-se para a aula</h2>
+        <p class="note-text">15 perguntas: 5 fáceis, 5 médias, 4 difíceis e a grande Pergunta do Fisicão.</p>
+        <p class="note-text note-text--muted">Sem cronômetro — pense com calma e use as ajudas (incluindo o Pular) no momento certo.</p>
+        <button id="startBtn" class="chalk-btn chalk-btn--primary">Começar a prova</button>
+      </div>
+    </section>
+
+    <!-- Tela do jogo -->
+    <section id="gameScreen" class="screen board-scene">
+      <header class="board-topbar">
+        <div class="chalk-logo">Show do <span class="accent">Fisicão</span></div>
+        <button id="pauseBtn" class="chalk-icon-btn" title="Pausar jogo">Ⅱ</button>
+      </header>
+
+      <div class="game-wrap">
+        <div class="quiz-column">
+          <div class="board-tag-row">
+            <span id="difficultyLabel" class="board-tag">FÁCIL</span>
+            <span id="questionCounter" class="board-tag board-tag--muted">Pergunta 1/14</span>
+          </div>
+
+          <div class="ruler-track">
+            <div id="progressBar" class="ruler-fill"></div>
+          </div>
+
+          <div class="note-card note-card--question">
+            <span class="tape tape--left"></span>
+            <span class="tape tape--right"></span>
+            <div id="questionNumber" class="question-tab">PERGUNTA 1</div>
+            <h1 id="questionText" class="question-text">Carregando...</h1>
+          </div>
+
+          <div id="answers" class="answers"></div>
+
+          <div class="tools-row">
+            <button id="helpBtn" class="tool-btn">
+              <span class="tool-icon">🧠</span>
+              <span class="tool-label">Cartas de Newton</span>
+              <span id="helpCount" class="tool-badge">3</span>
+            </button>
+            <button id="audienceBtn" class="tool-btn">
+              <span class="tool-icon">📣</span>
+              <span class="tool-label">Plateia Fisicona</span>
+            </button>
+            <button id="formulaBtn" class="tool-btn">
+              <span class="tool-icon">📐</span>
+              <span class="tool-label">Fórmula de Bolso</span>
+            </button>
+            <button id="skipBtn" class="tool-btn">
+              <span class="tool-icon">⏭️</span>
+              <span class="tool-label">Pular Pergunta</span>
+              <span id="skipCount" class="tool-badge">3</span>
+            </button>
+          </div>
+
+          <div id="explanation" class="sticky-note hidden"></div>
+          <button id="nextBtn" class="chalk-btn chalk-btn--primary chalk-btn--next hidden">Próxima pergunta →</button>
+        </div>
+
+        <aside class="prize-column">
+          <h3 class="prize-title">Quadro de notas</h3>
+          <div id="prizeLadder" class="prize-ladder"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Overlay de pausa -->
+    <div id="pauseOverlay" class="overlay hidden">
+      <div class="pinned-note">
+        <span class="pin">📌</span>
+        <div class="pinned-icon">Ⅱ</div>
+        <h2>Aula pausada</h2>
+        <p>Respire fundo. O jogo está pausado.</p>
+        <button id="resumeBtn" class="chalk-btn chalk-btn--primary">Continuar</button>
+      </div>
+    </div>
+
+    <!-- Modal da ajuda -->
+    <div id="helpModal" class="overlay hidden">
+      <div class="pinned-note">
+        <span class="pin">📌</span>
+        <h2>Cartas de Newton</h2>
+        <p>Quantas alternativas erradas deseja eliminar?</p>
+        <div class="help-options">
+          <button data-remove="1">Eliminar 1</button>
+          <button data-remove="2">Eliminar 2</button>
+          <button data-remove="3">Eliminar 3</button>
+        </div>
+        <button id="closeHelp" class="chalk-btn chalk-btn--ghost">Cancelar</button>
+      </div>
+    </div>
+
+    <!-- Modal da Plateia Fisicona -->
+    <div id="audienceModal" class="overlay hidden">
+      <div class="pinned-note pinned-note--wide">
+        <span class="pin">📌</span>
+        <div class="pinned-icon">📣</div>
+        <h2>Plateia Fisicona</h2>
+        <p>A turma votou! Use a maior porcentagem como pista, mas a decisão final é sua.</p>
+        <div id="audienceResults" class="audience-results"></div>
+        <button id="closeAudience" class="chalk-btn chalk-btn--ghost">Fechar</button>
+      </div>
+    </div>
+
+    <!-- Modal da Fórmula de Bolso -->
+    <div id="formulaModal" class="overlay hidden">
+      <div class="pinned-note">
+        <span class="pin">📌</span>
+        <div class="pinned-icon">📐</div>
+        <h2>Fórmula de Bolso</h2>
+        <p>O professor liberou uma fórmula que pode ajudar nesta questão:</p>
+        <div id="formulaContent" class="formula-content"></div>
+        <button id="closeFormula" class="chalk-btn chalk-btn--ghost">Fechar</button>
+      </div>
+    </div>
+
+    <!-- Tela final -->
+    <section id="endScreen" class="screen board-scene">
+      <div class="report-card">
+        <span class="tape tape--left"></span>
+        <span class="tape tape--right"></span>
+        <div id="resultIcon" class="report-icon">🏆</div>
+        <h1 id="resultTitle" class="report-title">Parabéns!</h1>
+        <p id="resultMessage" class="report-message"></p>
+        <div class="report-stats">
+          <div><strong id="finalScore">0</strong><span>Pontos</span></div>
+          <div><strong id="finalCorrect">0</strong><span>Acertos</span></div>
+          <div><strong id="finalQuestions">0</strong><span>Perguntas</span></div>
+        </div>
+        <button id="restartBtn" class="chalk-btn chalk-btn--primary">Jogar novamente</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

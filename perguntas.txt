@@ -1,0 +1,122 @@
+Um estudante realizou uma medição e encontrou o valor 0,005060 m. Considerando as regras dos algarismos significativos, assinale a alternativa correta:
+
+a) A medida possui 4 algarismos significativos, pois os zeros à esquerda não são significativos, enquanto os zeros localizados entre ou após algarismos significativos podem ser.
+b) A medida possui 6 algarismos significativos, pois todos os zeros presentes no número devem ser considerados.
+c) A medida possui 3 algarismos significativos, pois somente os algarismos diferentes de zero são significativos.
+d) A medida possui 6 algarismos significativos, pois todos os zeros depois da vírgula são automaticamente significativos.
+e) A medida possui 2 algarismos significativos, pois os zeros nunca são considerados significativos.
+2- A primeira Lei de Newton para o Movimento, ou Lei da Inércia, tem como consequência que: 
+
+a) Se um determinado objeto se encontrar em equilíbrio, então nenhuma força atua sobre ele. 
+b) Se um objeto estiver em movimento, ele está sob ação de uma força e, assim que essa força cessa, o 
+movimento também cessa. 
+c) Se a soma das forças que agem num objeto for nula, ele estará com velocidade constante ou parado em relação a um referencial inercial.
+d) Se um objeto se deslocar com velocidade constante, em nenhuma hipótese ele pode ser descrito como 
+estando parado. 
+e) Se um objeto estiver com velocidade constante em relação a um referencial inercial, a soma das forças que atuam sobre ele não é nula
+3- Um elevador está subindo com velocidade constante. Dentro dele, uma pessoa está parada sobre uma balança. Em determinado momento, o elevador começa a acelerar para cima.
+Sobre as forças que atuam na pessoa e a indicação da balança, é correto afirmar que:
+
+a) Durante todo o movimento, a força normal é igual ao peso, pois a pessoa permanece em contato com a balança.
+b) Quando o elevador acelera para cima, a força normal exercida pela balança sobre a pessoa é maior que seu peso, pois existe uma força resultante para cima.
+c) Quando o elevador acelera para cima, o peso da pessoa aumenta, enquanto a força normal permanece constante.
+d) A força normal é sempre maior que o peso em qualquer situação em que o elevador esteja subindo.
+e) Como a pessoa está parada e…
+5- Durante um jogo no estádio do Mineirão, o professor Allanzin se emociona com o gol do e começa a girar sua bandeira do time em movimento circular. Em 5 segundos, a bandeira completa 10 voltas.
+              Qual é a frequência desse movimento?       
+                                                                              
+a) 0,5 Hz                                                           
+b) 1 Hz
+c) 2 Hz
+d) 5 Hz
+e) 10 Hz
+4- Um passageiro está dentro de um ônibus que está parado. Quando o ônibus começa a acelerar rapidamente para frente, o passageiro tende a se deslocar para trás.
+  Esse fenômeno está relacionado principalmente a qual Lei de Newton?
+          a) 1ª Lei de Newton — Lei da Inércia
+           b) 2ª Lei de Newton
+           c) 3ª Lei de Newton — Ação e Reação
+           d) Lei da Gravitação Universal
+           e) 1ª Lei de Newton - Lei da conservação das massas
+6- Um carro percorre uma reta com movimento uniformemente variado. Sua velocidade inicial é de 10 m/s, e ele adquire uma aceleração constante de 3 m/s². Após 5 segundos de movimento, assinale a alternativa que indica corretamente a velocidade alcançada e o espaço percorrido pelo carro, respectivamente:
+     a) 25 m/s e 87,5 m
+     b) 15 m/s e 62,5 m
+     c) 40 m/s e 125 m
+     d) 30 m/s e 75 m
+     e) 25 m/s e 97,5 m
+7- Dois vetores perpendiculares, ū e v possuem módulos de 6 unidades e 8 unidades, respectivamente
+             Determine o módulo do 
+vetor resultante S = u + v.
+a) 6 unidades 
+b) 8 unidades 
+c) 10 unidades 
+d) 14 unidades 
+e) -10 unidades
+
+
+
+
+(tenta botar setinha nos vetores)
+8- Um carrossel gira uniformemente, efetuando uma rotação completa a cada 4,0 segundos, sua circunferência é de raio 2 m. De acordo com essas informações, determine a velocidade escalar de um dos cavalinhos. 
+             Considere π = 3.
+a) 2 m/s
+b) 3 m/s
+c) 5 m/s
+d) 10 m/s
+e) 12 m/s
+9- Um portão elétrico de massa 80 kg está ligado, por meio de um cabo de massa desprezível que passa por uma polia com massa também desprezível, a um contrapeso de massa desconhecida. O sistema é liberado e o contrapeso desce, fazendo com que o portão suba com aceleração de módulo 2 m/s².
+             Desprezando o atrito e qualquer força exercida pelo motor, determine a massa        do contrapeso.
+Considere g = 10m/s².
+a) 60 kg
+b) 90 kg
+c) 80 kg
+d) 100 kg
+e) 120 kg
+10- Um estudante percorre o trajeto de sua casa até a escola. No primeiro trecho, ele percorre 1,2 km em 10 minutos. Em seguida, continua caminhando e percorre mais 600 m em 5 minutos.
+Considerando todo o percurso, determine a velocidade média do estudante em m/s.
+
+a) 1,5 m/s
+b) 1,8 m/s
+c) 2,0 m/s
+d) 2,2 m/s
+e) 2,5 m/s
+11- Uma pedra é lançada verticalmente para cima, a partir do topo de um prédio de 20 m de altura, com velocidade inicial de 30 m/s. Considere g=10 m/s² e despreze a resistência do ar.
+              Qual é a altura máxima atingida pela pedra em relação ao solo?
+a) 45 m
+b) 55 m
+c) 60 m
+d) 65 m
+e) 70 m
+12- Um corpo é lançado verticalmente para cima, com uma velocidade inicial de 10 m/s. Dois décimos de segundos depois, outro corpo foi lançado do mesmo ponto com a mesma velocidade inicial. A aceleração da gravidade é de 10 m/s. Quando ocorrerá o encontro do corpo? Desconsidere a resistência do ar.
+a)  a uma altura de 4,70 m acima do ponto de lançamento.
+b) a uma altura de 4,95 m acima do ponto de lançamento.
+c) um décimo de segundo após o lançamento da segunda partícula.
+d) a uma altura de 4,85 m acima do ponto de lançamento.
+e) 1,1 s após o lançamento da segunda partícula.
+13- Em uma superfície lisa um corpo X descreve uma trajetória circular de raio 50 cm, realizando uma volta completa a cada 2 s. Ao passar pelo ponto H, o corpo abandona a trajetória circular pela tangente, passando a se mover com velocidade constante. Após 4 s, X encontra-se no ponto P.
+
+No mesmo instante em que X sai da circunferência pelo ponto H, um corpo K, inicialmente em repouso e situado a 13,5 m do ponto P, começa a se mover com aceleração constante em direção a P. Sabendo que os corpos se encontram em P após X sair pela tangente, determine o valor aproximado da aceleração do corpo K somado da velocidade linear do corpo X.
+Considere π=3.
+
+a) 3,20 m/s2
+b) 3,18  m/s2
+c) 3,25 m/s2
+d) 3,19 m/s2
+e) 3, 29 m/s2
+14- Um sistema é formado por três polias. A polia A, de raio 10 cm, está ligada à polia B, de raio 25 cm, por uma correia que não desliza. A polia B está presa ao mesmo eixo da polia C, de raio 15 cm. Assim, B e C possuem a mesma velocidade angular.
+
+A velocidade linear de um ponto localizado na borda da polia A é 6 m/s. Considerando π = 3, qual é a velocidade linear de um ponto localizado na borda da polia C?
+
+a) 2,4 m/s
+b) 3,6 m/s
+c) 4,0 m/s
+d) 4,5 m/s
+e) 6,0 m/s
+15- Duas cidades, A e B, estão separadas por uma distância de 189 km. Às 8h, um carro parte da cidade A em direção à cidade B, deslocando-se com velocidade constante de 72 km/h.
+Ao mesmo tempo, um ônibus parte da cidade B em direção à cidade A, com velocidade constante de 54 km/h.
+Considerando que ambos os motoristas mantêm suas velocidades constantes, em que horário os dois veículos se encontrarão?
+a) 9h00
+b) 9h15
+c) 9h25
+d) 9h30
+e) 9h40
+Gabarito: D
