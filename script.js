@@ -4,12 +4,12 @@
    ========================================================= */
 
 const QUESTIONS = {
-  /* As perguntas abaixo vêm do arquivo perguntas.txt (fonte oficial das questões) + nova questão de MU. */
+  /* Ordem orientada por dificuldade (Fácil → Médio → Difícil → Fisicão) */
   facil: [
     {
-      q: "Um estudante realizou uma medição e encontrou o valor 0,005060 m. Considerando as regras dos algarismos significativos, qual é a alternativa correta?",
+      q: "Um estudante realizou uma medição e encontrou o valor 0,005060 m. Considerando as regras dos algarismos significativos, assinale a alternativa correta:",
       a: [
-        "A medida possui 4 algarismos significativos, pois os zeros à esquerda não são significativos, enquanto os zeros entre ou após algarismos significativos podem ser.",
+        "A medida possui 4 algarismos significativos, pois os zeros à esquerda não são significativos, enquanto os zeros localizados entre ou após algarismos significativos podem ser.",
         "A medida possui 6 algarismos significativos, pois todos os zeros presentes no número devem ser considerados.",
         "A medida possui 3 algarismos significativos, pois somente os algarismos diferentes de zero são significativos.",
         "A medida possui 6 algarismos significativos, pois todos os zeros depois da vírgula são automaticamente significativos.",
@@ -20,48 +20,18 @@ const QUESTIONS = {
       formula: "Zeros à esquerda: nunca significativos. Zeros entre ou após algarismos significativos: contam."
     },
     {
-      q: "A primeira Lei de Newton (Lei da Inércia) tem como consequência que:",
+      q: "A primeira Lei de Newton para o Movimento, ou Lei da Inércia, tem como consequência que:",
       a: [
-        "Se um objeto está em equilíbrio, então nenhuma força atua sobre ele.",
-        "Se um objeto está em movimento, ele está sob ação de uma força e, assim que essa força cessa, o movimento também cessa.",
-        "Se a soma das forças que agem sobre um objeto é nula, ele estará com velocidade constante ou parado em relação a um referencial inercial.",
-        "Se um objeto se desloca com velocidade constante, em nenhuma hipótese ele pode ser descrito como estando parado.",
-        "Se um objeto está com velocidade constante em relação a um referencial inercial, a soma das forças que atuam sobre ele não é nula."
+        "Se um determinado objeto se encontrar em equilíbrio, então nenhuma força atua sobre ele.",
+        "Se um objeto estiver em movimento, ele está sob ação de uma força e, assim que essa força cessa, o movimento também cessa.",
+        "Se a soma das forças que agem num objeto for nula, ele estará com velocidade constante ou parado em relação a um referencial inercial.",
+        "Se um objeto se deslocar com velocidade constante, em nenhuma hipótese ele pode ser descrito como estando parado.",
+        "Se um objeto estiver com velocidade constante em relação a um referencial inercial, a soma das forças que atuam sobre ele não é nula."
       ],
       c: 2,
       e: "A Lei da Inércia afirma que um corpo permanece em repouso ou em MRU quando a resultante das forças que agem sobre ele é nula — não que nenhuma força atue, mas sim que elas se cancelam.",
       formula: "1ª Lei de Newton: ΣF = 0 ⇒ velocidade constante (repouso ou MRU)"
     },
-    {
-      q: "Um passageiro está dentro de um ônibus parado. Quando o ônibus começa a acelerar rapidamente para frente, o passageiro tende a se deslocar para trás em relação ao veículo. Esse fenômeno está relacionado principalmente a qual Lei de Newton?",
-      a: [
-        "1ª Lei de Newton — Lei da Inércia",
-        "2ª Lei de Newton",
-        "3ª Lei de Newton — Ação e Reação",
-        "Lei da Gravitação Universal",
-        "1ª Lei de Newton — Lei da conservação das massas"
-      ],
-      c: 0,
-      e: "Pela inércia, o corpo do passageiro tende a manter seu estado de repouso enquanto o ônibus acelera para frente, causando a sensação de ser jogado para trás.",
-      formula: "1ª Lei de Newton (Inércia): um corpo tende a manter seu estado de repouso ou MRU."
-    },
-    {
-      q: "Durante um jogo no estádio do Mineirão, o professor Allanzin se emociona com o gol do time e começa a girar sua bandeira em movimento circular. Em 5 segundos, a bandeira completa 10 voltas. Qual é a frequência desse movimento?",
-      a: ["0,5 Hz", "1 Hz", "2 Hz", "5 Hz", "10 Hz"],
-      c: 2,
-      e: "A frequência é o número de voltas dividido pelo tempo: f = n/t = 10/5 = 2 Hz.",
-      formula: "Frequência: f = n° de voltas / tempo"
-    },
-    {
-      q: "Dois vetores perpendiculares, u e v, possuem módulos de 6 unidades e 8 unidades, respectivamente. Determine o módulo do vetor resultante S = u + v.",
-      a: ["6 unidades", "8 unidades", "10 unidades", "14 unidades", "-10 unidades"],
-      c: 2,
-      e: "Para vetores perpendiculares, o módulo da resultante é dado pelo teorema de Pitágoras: S = √(6² + 8²) = √100 = 10 unidades.",
-      formula: "Vetores perpendiculares: |S| = √(u² + v²)"
-    }
-  ],
-
-  medio: [
     {
       q: "Um elevador está subindo com velocidade constante. Dentro dele, uma pessoa está parada sobre uma balança. Em determinado momento, o elevador começa a acelerar para cima. Sobre as forças que atuam na pessoa e a indicação da balança, é correto afirmar que:",
       a: [
@@ -69,39 +39,69 @@ const QUESTIONS = {
         "Quando o elevador acelera para cima, a força normal exercida pela balança sobre a pessoa é maior que seu peso, pois existe uma força resultante para cima.",
         "Quando o elevador acelera para cima, o peso da pessoa aumenta, enquanto a força normal permanece constante.",
         "A força normal é sempre maior que o peso em qualquer situação em que o elevador esteja subindo.",
-        "Como a pessoa está parada em relação ao elevador, a força normal nunca pode ser diferente do peso."
+        "Como a pessoa está parada em relação ao elevador, a força resultante sobre ela é necessariamente nula."
       ],
       c: 1,
       e: "Aplicando a 2ª Lei de Newton na pessoa: N − P = ma. Quando o elevador acelera para cima, N = P + ma > P, ou seja, a normal supera o peso.",
       formula: "2ª Lei de Newton (elevador acelerando para cima): N − P = m·a"
     },
     {
-      q: "Um carro percorre uma reta com movimento uniformemente variado. Sua velocidade inicial é de 10 m/s, e ele adquire uma aceleração constante de 3 m/s². Após 5 segundos de movimento, qual a velocidade alcançada e o espaço percorrido pelo carro, respectivamente?",
+      q: "Um passageiro está dentro de um ônibus inicialmente parado. Quando o ônibus começa a acelerar rapidamente para frente, o passageiro tende a se deslocar para trás. Esse fenômeno está relacionado principalmente a qual Lei de Newton?",
+      a: [
+        "1ª Lei de Newton – Lei da inércia: o passageiro tende a manter seu estado de repouso em relação ao solo enquanto o ônibus acelera para a frente.",
+        "2ª Lei de Newton - a aceleração do ônibus gera uma força horizontal para trás sobre o passageiro.",
+        "3ª Lei de Newton – Ação e Reação: o ônibus empurra o passageiro para trás, e o passageiro empurra o ônibus para a frente.",
+        "2ª Lei de Newton - como o ônibus acelera para a frente, o passageiro sofre uma força resultante na mesma direção da aceleração e, por isso, move-se para trás em relação ao ônibus.",
+        "1ª Lei de Newton – Lei da Inércia: o passageiro é empurrado para trás porque a inércia produz uma força contrária ao movimento do ônibus."
+      ],
+      c: 0,
+      e: "Pela inércia, o corpo do passageiro tende a manter seu estado de repouso enquanto o ônibus acelera para frente, causando a sensação de ser jogado para trás.",
+      formula: "1ª Lei de Newton (Inércia): um corpo tende a manter seu estado de repouso ou MRU."
+    },
+    {
+      q: "Durante um jogo no estádio do Mineirão, o professor Allanzin se emociona com o gol e começa a girar sua bandeira do time em movimento circular. Em 5 segundos, a bandeira completa 10 voltas. Qual é a frequência desse movimento?",
+      a: ["0,5 Hz", "1 Hz", "2 Hz", "5 Hz", "10 Hz"],
+      c: 2,
+      e: "A frequência é o número de voltas dividido pelo tempo: f = n/t = 10/5 = 2 Hz.",
+      formula: "Frequência: f = n° de voltas / tempo"
+    }
+  ],
+
+  medio: [
+    {
+      q: "Um carro percorre uma reta com movimento uniformemente variado. Sua velocidade inicial é de 10 m/s, e ele adquire uma aceleração constante de 3 m/s². Após 5 segundos de movimento, assinale a alternativa que indica corretamente a velocidade alcançada e o espaço percorrido pelo carro, respectivamente:",
       a: ["25 m/s e 87,5 m", "15 m/s e 62,5 m", "40 m/s e 125 m", "30 m/s e 75 m", "25 m/s e 97,5 m"],
       c: 0,
       e: "v = v₀ + at = 10 + 3·5 = 25 m/s. s = v₀t + at²/2 = 10·5 + 3·25/2 = 50 + 37,5 = 87,5 m.",
       formula: "MRUV: v = v₀ + a·t ; s = v₀·t + (a·t²)/2"
     },
     {
-      q: "Um carrossel gira uniformemente, efetuando uma rotação completa a cada 4,0 segundos, e sua circunferência tem raio 2 m. Considere π = 3. Determine a velocidade escalar de um dos cavalinhos, localizado na borda do carrossel.",
+      q: "Dois vetores perpendiculares, ū e v̄, possuem módulos de 6 unidades e 8 unidades, respectivamente. Determine o módulo do vetor resultante S̄ = ū + v̄.",
+      a: ["6 unidades", "8 unidades", "10 unidades", "14 unidades", "-10 unidades"],
+      c: 2,
+      e: "Para vetores perpendiculares, o módulo da resultante é dado pelo teorema de Pitágoras: |S̄| = √(6² + 8²) = √100 = 10 unidades.",
+      formula: "Vetores perpendiculares: |S̄| = √(u² + v²)"
+    },
+    {
+      q: "Um carrossel gira uniformemente, efetuando uma rotação completa a cada 4,0 segundos, sua circunferência é de raio 2 m. De acordo com essas informações, determine a velocidade escalar de um dos cavalinhos. Considere π = 3.",
       a: ["2 m/s", "3 m/s", "5 m/s", "10 m/s", "12 m/s"],
       c: 1,
       e: "v = 2πR/T = 2·3·2/4 = 12/4 = 3 m/s.",
       formula: "Movimento circular: v = 2πR / T"
     },
     {
-      q: "Um estudante percorre o trajeto de sua casa até a escola. No primeiro trecho, percorre 1,2 km em 10 minutos. Em seguida, continua caminhando e percorre mais 600 m em 5 minutos. Considerando todo o percurso, determine a velocidade média do estudante em m/s.",
+      q: "Um portão elétrico de massa 80 kg está ligado, por meio de um cabo de massa desprezível que passa por uma polia com massa também desprezível, a um contrapeso de massa desconhecida. O sistema é liberado e o contrapeso desce, fazendo com que o portão suba com aceleração de módulo 2 m/s². Desprezando o atrito e qualquer força exercida pelo motor, determine a massa do contrapeso. Considere g = 10 m/s².",
+      a: ["60 kg", "90 kg", "80 kg", "100 kg", "120 kg"],
+      c: 4,
+      e: "No portão (sobe): T − Pportão = Mportão·a ⇒ T = 80·(10+2) = 960 N. No contrapeso (desce): m·g − T = m·a ⇒ m·(10−2) = 960 ⇒ m = 120 kg.",
+      formula: "Máquina de Atwood: T = M(g+a) no corpo que sobe; m = T / (g−a) no corpo que desce"
+    },
+    {
+      q: "Um estudante percorre o trajeto de sua casa até a escola. No primeiro trecho, ele percorre 1,2 km em 10 minutos. Em seguida, continua caminhando e percorre mais 600 m em 5 minutos. Considerando todo o percurso, determine a velocidade média do estudante em m/s.",
       a: ["1,5 m/s", "1,8 m/s", "2,0 m/s", "2,2 m/s", "2,5 m/s"],
       c: 2,
       e: "Distância total = 1200 + 600 = 1800 m. Tempo total = 15 min = 900 s. vm = 1800/900 = 2,0 m/s.",
       formula: "Velocidade média: vₘ = distância total / tempo total"
-    },
-    {
-      q: "Duas cidades, A e B, estão separadas por uma distância de 189 km. Às 8h, um carro parte da cidade A em direção à cidade B, deslocando-se com velocidade constante de 72 km/h. Ao mesmo tempo, um ônibus parte da cidade B em direção à cidade A, com velocidade constante de 54 km/h. Considerando que ambos os motoristas mantêm suas velocidades constantes, em que horário os dois veículos se encontrarão?",
-      a: ["9h00", "9h15", "9h25", "9h30", "9h40"],
-      c: 3,
-      e: "Velocidade relativa de aproximação (sentidos opostos): 72 + 54 = 126 km/h. Tempo até o encontro: 189 ÷ 126 = 1,5 h = 1 h 30 min. Partindo às 8h, encontram-se às 9h30.",
-      formula: "MRU (encontro em sentidos opostos): t = Δs / (v₁ + v₂)"
     }
   ],
 
@@ -114,14 +114,7 @@ const QUESTIONS = {
       formula: "Lançamento vertical: h = v₀² / (2g)"
     },
     {
-      q: "Um portão elétrico de massa 80 kg está ligado, por meio de um cabo de massa desprezível que passa por uma polia (também de massa desprezível), a um contrapeso de massa desconhecida. O sistema é liberado e o contrapeso desce, fazendo o portão subir com aceleração de módulo 2 m/s². Desprezando o atrito e qualquer força do motor, determine a massa do contrapeso. Considere g = 10 m/s².",
-      a: ["60 kg", "90 kg", "80 kg", "100 kg", "120 kg"],
-      c: 4,
-      e: "No portão (sobe): T − Pportão = Mportão·a ⇒ T = 80·(10+2) = 960 N. No contrapeso (desce): m·g − T = m·a ⇒ m·(10−2) = 960 ⇒ m = 120 kg.",
-      formula: "Máquina de Atwood: T = M(g+a) no corpo que sobe; m = T / (g−a) no corpo que desce"
-    },
-    {
-      q: "Um corpo é lançado verticalmente para cima com velocidade inicial de 10 m/s. Dois décimos de segundo depois, outro corpo é lançado do mesmo ponto com a mesma velocidade inicial. Considere g = 10 m/s² e despreze a resistência do ar. Em que condição ocorrerá o encontro dos corpos?",
+      q: "Um corpo é lançado verticalmente para cima, com uma velocidade inicial de 10 m/s. Dois décimos de segundos depois, outro corpo foi lançado do mesmo ponto com a mesma velocidade inicial. A aceleração da gravidade é de 10 m/s². Quando ocorrerá o encontro dos corpos? Desconsidere a resistência do ar.",
       a: [
         "A uma altura de 4,70 m acima do ponto de lançamento.",
         "A uma altura de 4,95 m acima do ponto de lançamento.",
@@ -134,7 +127,14 @@ const QUESTIONS = {
       formula: "Lançamento vertical: y(t) = v₀t − g·t²/2 (igualar as posições dos dois corpos)"
     },
     {
-      q: "Um sistema é formado por três polias. A polia A, de raio 10 cm, está ligada à polia B, de raio 25 cm, por uma correia que não desliza. A polia B está presa ao mesmo eixo da polia C, de raio 15 cm — assim, B e C possuem a mesma velocidade angular. A velocidade linear de um ponto na borda da polia A é 6 m/s. Considerando π = 3, qual é a velocidade linear de um ponto na borda da polia C?",
+      q: "Em uma superfície lisa um corpo X descreve uma trajetória circular de raio 50 cm, realizando uma volta completa a cada 2 s. Ao passar pelo ponto H, o corpo abandona a trajetória circular pela tangente, passando a se mover com velocidade constante. Após 4 s, X encontra-se no ponto P. No mesmo instante em que X sai da circunferência pelo ponto H, um corpo K, inicialmente em repouso e situado a 13,5 m do ponto P, começa a se mover com aceleração constante em direção a P. Sabendo que os corpos se encontram em P após X sair pela tangente, determine o valor aproximado da aceleração do corpo K somado da velocidade linear do corpo X. Considere π = 3.",
+      a: ["3,20 m/s²", "3,18 m/s²", "3,25 m/s²", "3,19 m/s²", "3,29 m/s²"],
+      c: 3,
+      e: "Velocidade tangencial de X: v = 2πR/T = 2·3·0,5/2 = 1,5 m/s. Como X leva 4 s para ir de H a P, a distância HP = 1,5·4 = 6 m. K percorre 13,5 m em 4 s partindo do repouso: 13,5 = a·4²/2 ⇒ a = 1,6875 m/s². Somando: 1,6875 + 1,5 ≈ 3,19 m/s².",
+      formula: "v = 2πR/T (MCU) ; Δs = a·t²/2 (repouso, aceleração constante)"
+    },
+    {
+      q: "Um sistema é formado por três polias. A polia A, de raio 10 cm, está ligada à polia B, de raio 25 cm, por uma correia que não desliza. A polia B está presa ao mesmo eixo da polia C, de raio 15 cm. Assim, B e C possuem a mesma velocidade angular. A velocidade linear de um ponto localizado na borda da polia A é 6 m/s. Considerando π = 3, qual é a velocidade linear de um ponto localizado na borda da polia C?",
       a: ["2,4 m/s", "3,6 m/s", "4,0 m/s", "4,5 m/s", "6,0 m/s"],
       c: 1,
       e: "Como a correia não desliza, v_B = v_A = 6 m/s. ω_B = v_B/r_B = 6/0,25 = 24 rad/s. Como B e C compartilham o eixo, ω_C = 24 rad/s. Logo, v_C = ω_C·r_C = 24·0,15 = 3,6 m/s.",
@@ -144,40 +144,40 @@ const QUESTIONS = {
 
   fisicao: [
     {
-      q: "Em uma superfície lisa, um corpo X descreve uma trajetória circular de raio 50 cm, completando uma volta a cada 2 s. Ao passar pelo ponto H, o corpo abandona a trajetória circular pela tangente, passando a se mover com velocidade constante. Após 4 s, X encontra-se no ponto P. No mesmo instante em que X sai da circunferência por H, um corpo K, inicialmente em repouso e situado a 13,5 m do ponto P, começa a se mover com aceleração constante em direção a P. Sabendo que os dois corpos se encontram em P, determine o valor aproximado da aceleração do corpo K somada à velocidade linear do corpo X. Considere π = 3.",
-      a: ["3,20 m/s²", "3,18 m/s²", "3,25 m/s²", "3,19 m/s²", "3,29 m/s²"],
+      q: "Um motorista que atende a uma chamada de celular é levado à desatenção, aumentando a possibilidade de acidentes ocorrerem em razão do aumento de seu tempo de reação. Considere dois motoristas, o primeiro atento e o segundo utilizando o celular enquanto dirige. Eles aceleram seus carros inicialmente a 1,00 m/s². Em resposta a uma emergência, freiam com uma desaceleração igual a 5,00 m/s². O motorista atento aciona o freio à velocidade de 14,0 m/s, enquanto o desatento, em situação análoga, leva 1,0 segundo a mais para iniciar a frenagem. Que distância o motorista desatento percorre a mais do que o motorista atento, até a parada total dos carros?",
+      a: ["2,90 m", "14,0 m", "14,5 m", "17,4 m", "37,0 m"],
       c: 3,
-      e: "Velocidade tangencial de X: v = 2πR/T = 2·3·0,5/2 = 1,5 m/s. Como X leva 4 s para ir de H a P, a distância HP = 1,5·4 = 6 m. K percorre 13,5 m em 4 s partindo do repouso: 13,5 = a·4²/2 ⇒ a = 1,6875 m/s². Somando: 1,6875 + 1,5 ≈ 3,19 m/s².",
-      formula: "v = 2πR/T (MCU) ; Δs = a·t²/2 (repouso, aceleração constante)"
+      e: "Motorista atento: freia a partir de 14 m/s com a = −5 m/s². Distância de frenagem: v² = v₀² + 2aΔs ⇒ 0 = 196 − 10Δs ⇒ Δs = 19,6 m. Motorista desatento: continua 1 s a mais acelerando (v = 14 + 1·1 = 15 m/s) e percorre mais 14,5 m nesse 1 s. Depois freia de 15 m/s: Δs = 22,5 m. Total extra ≈ (14,5 + 22,5) − 19,6 = 17,4 m.",
+      formula: "MRUV: v² = v₀² + 2aΔs ; Δs = v₀t + (a t²)/2"
     }
   ]
 };
 
-/* Banco de perguntas reservas (3 questões). Usadas quando o jogador ativa o botão "Pular". */
+/* Banco de perguntas reservas (3 questões). Usadas quando o jogador ativa o "Pulo Quântico". */
 const RESERVE_QUESTIONS = [
   {
-    q: "Um carro se desloca com velocidade constante de 80 km/h. Quantos quilômetros ele percorre em 2 horas e 15 minutos?",
-    a: ["160 km", "170 km", "180 km", "190 km", "200 km"],
-    c: 2,
-    e: "2 h 15 min = 2,25 h. Distância = v · t = 80 · 2,25 = 180 km.",
-    formula: "MRU: Δs = v · t",
+    q: "Um bloco de 5 kg está sobre uma superfície sem atrito. Uma força horizontal de 20 N é aplicada sobre ele. Qual será a aceleração do bloco?",
+    a: ["2 m/s²", "4 m/s²", "5 m/s²", "6 m/s²", "10 m/s²"],
+    c: 1,
+    e: "Pela 2ª Lei de Newton, F = m·a. Assim, a = F/m = 20/5 = 4 m/s².",
+    formula: "2ª Lei de Newton: F = m·a",
     difficulty: "medio"
   },
   {
-    q: "Dois móveis partem do mesmo ponto no mesmo instante, em sentidos opostos, com velocidades constantes de 40 km/h e 50 km/h. Após 3 horas, qual a distância entre eles?",
-    a: ["120 km", "150 km", "210 km", "270 km", "300 km"],
+    q: "O ciclista Allan decide descer o morro da avenida Independência. Ele parte do repouso e acelera uniformemente. Após percorrer 100 m, sua velocidade é de 20 m/s. Em seguida, ele mantém essa velocidade constante por 8 segundos e depois freia uniformemente até parar, percorrendo mais 40 m. Qual é a distância total percorrida pelo Allan em todo o trajeto?",
+    a: ["100 m", "140 m", "180 m", "260 m", "300 m"],
+    c: 4,
+    e: "A distância total é a soma dos três trechos: 100 m + (20 m/s × 8 s) + 40 m = 100 + 160 + 40 = 300 m.",
+    formula: "Distância total = Δs₁ + Δs₂ + Δs₃",
+    difficulty: "medio"
+  },
+  {
+    q: "Duas cidades, A e B, estão separadas por uma distância de 189 km. Às 8h, um carro parte da cidade A em direção à cidade B, deslocando-se com velocidade constante de 72 km/h. Ao mesmo tempo, um ônibus parte da cidade B em direção à cidade A, com velocidade constante de 54 km/h. Considerando que ambos os motoristas mantêm suas velocidades constantes, em que horário os dois veículos se encontrarão?",
+    a: ["9h00", "9h15", "9h25", "9h30", "9h40"],
     c: 3,
-    e: "Velocidade relativa de afastamento = 40 + 50 = 90 km/h. Distância = 90 · 3 = 270 km.",
-    formula: "MRU (sentidos opostos): Δs = (v₁ + v₂) · t",
-    difficulty: "medio"
-  },
-  {
-    q: "Um ônibus percorre 240 km em 3 horas com velocidade constante. Qual deve ser a velocidade de um carro para percorrer a mesma distância em apenas 2 horas?",
-    a: ["80 km/h", "100 km/h", "120 km/h", "140 km/h", "160 km/h"],
-    c: 2,
-    e: "Velocidade do carro = distância / tempo = 240 km / 2 h = 120 km/h.",
-    formula: "MRU: v = Δs / t",
-    difficulty: "facil"
+    e: "A velocidade de aproximação é 72 + 54 = 126 km/h. O tempo até o encontro é 189 ÷ 126 = 1,5 h, ou 1 h 30 min. Partindo às 8h, eles se encontram às 9h30.",
+    formula: "MRU: t = Δs / (v₁ + v₂)",
+    difficulty: "dificil"
   }
 ];
 
@@ -345,7 +345,7 @@ function nextQuestion() {
   renderQuestion();
 }
 
-/* Botão Pular: substitui a pergunta atual por uma do banco de reservas (até 3 vezes). */
+/* Botão Pulo Quântico: substitui a pergunta atual por uma do banco de reservas (até 3 vezes). */
 function useSkip() {
   if (answered || paused || skipUses <= 0) return;
 
